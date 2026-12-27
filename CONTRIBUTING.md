@@ -8,7 +8,7 @@ Thank you! All you need is a GitHub account. Never contributed before? This is a
 2. **Do it.** [Without code](#without-code) or [with code](#with-code).
 3. **Open a pull request** that starts with `Closes #` and the number of the issue.
 
-Stuck? Ask on the issue. No question is too small.
+All tasks are listed in [Start here](../../issues/44). Stuck? Ask on the issue. No question is too small.
 
 ## Without code
 
