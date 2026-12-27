@@ -1,0 +1,85 @@
+@import '@fontsource-variable/gabarito';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+
+:root {
+  --ink: #16213a;
+  --soft: #55607a;
+  --yellow: #ffcb2e;
+  --mist: #eef1f6;
+  --line: #d3d9e4;
+  --blue: #1d4ed8;
+  --warn: #fff1d6;
+  --edge: clamp(1.25rem, 6vw, 6rem);
+  color: var(--ink);
+  background: #fff;
+  font: 1.0625rem/1.55 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; }
+#root { min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; }
+h1, h2, h3, .brand, .ask form, .answer { font-family: 'Gabarito Variable', system-ui, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 0.75rem; }
+h2 { font-size: 1.375rem; margin: 2.25rem 0 0.5rem; }
+h3 { font-size: 1.375rem; margin: 0; }
+p { margin: 0 0 1rem; max-width: 68ch; }
+a { color: var(--blue); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+
+.skip { position: absolute; left: -99rem; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: 0.5rem 1rem; z-index: 1; }
+.top { background: var(--yellow); padding: 1.1rem var(--edge); display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; align-items: baseline; }
+.top a { color: var(--ink); }
+.brand { font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.foot { background: var(--mist); padding: 1.5rem var(--edge); margin-top: 4rem; }
+.foot p { margin: 0.25rem 0; }
+.wide { padding: 2.25rem var(--edge) 0; max-width: 68rem; }
+
+/* The search box is the headline: a sentence the visitor finishes. */
+.ask { background: var(--yellow); padding: clamp(1.5rem, 6vh, 4.5rem) var(--edge) clamp(1.75rem, 5vh, 3.25rem); }
+.ask form { font-size: clamp(2.1rem, 6.4vw, 5rem); font-weight: 800; letter-spacing: -0.02em; }
+.ask label { display: block; }
+.ask input {
+  font: inherit; letter-spacing: inherit; color: var(--ink); width: 100%; padding: 0 0 0.08em; background: none;
+  border: 0; border-bottom: 0.09em solid var(--ink); border-radius: 0; appearance: none; text-overflow: ellipsis;
+}
+.ask input::placeholder { color: #7a5c00; opacity: 1; font-weight: 500; }
+.ask input:focus { outline: none; border-bottom-color: var(--blue); }
+.ask input::-webkit-search-cancel-button { appearance: none; }
+.answer { font-size: clamp(1.2rem, 2.4vw, 1.625rem); font-weight: 600; margin: 1.25rem 0 0; }
+
+.examples { list-style: none; padding: 0; margin: 1rem 0 2rem; columns: 20rem 2; column-gap: 3rem; }
+.examples li { padding: 0.45rem 0; font-size: 1.1875rem; break-inside: avoid; }
+.results { list-style: none; padding: 0; margin: 0; }
+.results li { padding: 1.25rem 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.results li:first-child { padding-top: 0; }
+.results p { margin: 0.35rem 0 0; }
+.quiet { color: var(--soft); font-size: 0.975rem; }
+.lead { font-size: 1.25rem; }
+.missing { margin-top: 1.75rem; font-size: 1.1875rem; }
+
+button, .button {
+  display: inline-block; font: inherit; font-weight: 700; color: #fff; background: var(--ink);
+  border: 0; border-radius: 0.5rem; padding: 0.7rem 1.2rem; text-decoration: none; cursor: pointer; margin: 0.5rem 0.75rem 0.5rem 0;
+}
+button:hover, .button:hover { background: var(--blue); }
+button:disabled { background: var(--soft); cursor: not-allowed; }
+
+.steps { padding-left: 1.5rem; }
+.steps li { padding: 0.25rem 0 0.25rem 0.35rem; }
+.steps li::marker { font-weight: 700; }
+.watch { background: var(--warn); padding: 0.9rem 1.1rem; border-radius: 0.5rem; }
+iframe { width: 100%; height: min(38rem, 80vh); border: 2px solid var(--ink); border-radius: 0.5rem; background: #fff; }
+
+.fields { max-width: 42rem; }
+.fields > label { display: block; font-weight: 700; margin: 1.4rem 0; }
+.fields small { display: block; font-weight: 400; font-size: 0.975rem; color: var(--soft); }
+.fields input:not([type='checkbox']), textarea {
+  display: block; width: 100%; font: inherit; color: inherit; padding: 0.6rem 0.75rem; margin-top: 0.4rem;
+  border: 2px solid var(--soft); border-radius: 0.5rem; background: #fff;
+}
+textarea { resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 1.4rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+legend { font-weight: 700; padding: 0; margin-bottom: 0.4rem; }
+fieldset input { width: 1.15rem; height: 1.15rem; vertical-align: -0.15rem; margin: 0 0.45rem 0 0; }
