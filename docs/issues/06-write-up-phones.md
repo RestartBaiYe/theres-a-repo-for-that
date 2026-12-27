@@ -1,0 +1,20 @@
+---
+title: Write up 3 tools for Android phones
+labels: easy, area: tools, good first issue
+---
+
+People look for help with Android phones, and we have few or no write-ups for it.
+
+## What to do
+
+1. Find three free, open-source tools that people without technical knowledge could use. Think of someone who wants to read books, block spam calls or manage files on a phone.
+2. Install each one and do a real task with it.
+3. Add one file per tool in `tools/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#write-up-a-tool) shows, with yourself in `triedBy`.
+
+Already there: LocalSend, KDE Connect and Joplin. Use the F-Droid catalogue to find more.
+
+## Done when
+
+- [ ] Three new files in `tools/`, and `npm run check` passes.
+- [ ] The pull request has a screenshot of each tool doing the task, on your own device.
+- [ ] Searching the site for a line from `solves` shows your tool.
