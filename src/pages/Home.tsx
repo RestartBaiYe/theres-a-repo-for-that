@@ -1,6 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { ToolRow } from '../ToolRow';
-import { askFor, searchFor } from '../links';
+import { askFor, page, searchFor } from '../links';
+import { DEVICES, runsFor, type Device } from '../tools';
 import { useFinder } from '../useFinder';
 
 const EXAMPLES = [
@@ -17,20 +18,29 @@ const SHOWN = 10;
 
 export function Home() {
   const [question, setQuestion] = useState('');
+  const [device, setDevice] = useState<Device | ''>('');
   const [limit, setLimit] = useState(SHOWN);
   const { find, state, count } = useFinder();
 
   // The address is only known in the browser, not when the page is built.
-  useEffect(() => setQuestion(new URLSearchParams(location.search).get('q') ?? ''), []);
+  useEffect(() => {
+    const address = new URLSearchParams(location.search);
+    setQuestion(address.get('q') ?? '');
+    setDevice(DEVICES.find((name) => name === address.get('on')) ?? '');
+  }, []);
 
-  function ask(text: string) {
+  function ask(text: string, on = device) {
     setQuestion(text);
+    setDevice(on);
     setLimit(SHOWN);
-    history.replaceState(null, '', text.trim() ? searchFor(text) : location.pathname);
+    history.replaceState(null, '', text.trim() ? searchFor(text, on) : location.pathname);
   }
 
   const asked = useDeferredValue(question).trim();
-  const found = useMemo(() => (asked ? find(asked, 50) : []), [asked, find]);
+  const found = useMemo(
+    () => (asked ? find(asked, Infinity).filter(({ tool }) => !device || runsFor(tool, device)).slice(0, 50) : []),
+    [asked, device, find],
+  );
   const good = found.filter((result) => result.fits);
   const shown = (good.length ? good : found.slice(0, 5)).slice(0, limit);
   const waiting = state === 'loading' && !good.length;
@@ -63,10 +73,20 @@ export function Home() {
               </li>
             ))}
           </ul>
+          <p><a href={page('browse/')}>Browse tools by topic</a></p>
           {state === 'ready' && <p className="quiet">Searching {count.toLocaleString('en')} tools.</p>}
         </section>
       ) : !waiting && (
         <section className="wide">
+          <p>
+            <label>
+              Show tools for{' '}
+              <select value={device} onChange={(event) => ask(question, event.target.value as Device | '')}>
+                <option value="">any device</option>
+                {DEVICES.map((name) => <option key={name}>{name}</option>)}
+              </select>
+            </label>
+          </p>
           {!good.length && (
             <p className="lead">
               {found.length ? 'These come closest. If none of them helps, ask for one and someone may build it.'
