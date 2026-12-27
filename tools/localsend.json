@@ -1,0 +1,24 @@
+{
+  "name": "LocalSend",
+  "repo": "localsend/localsend",
+  "about": "Sends files between phones and computers on the same Wi-Fi. No account and no internet needed.",
+  "solves": [
+    "send files from my phone to my laptop",
+    "share photos between Android and iPhone without a cable",
+    "AirDrop for Windows and Android",
+    "move files between devices without internet"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install LocalSend on both devices.",
+    "Connect both to the same Wi-Fi.",
+    "Pick the files, choose the other device, and accept there."
+  ],
+  "watchOut": "Public and college Wi-Fi often stops devices from seeing each other. A phone hotspot works."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Syncthing",
+  "repo": "syncthing/syncthing",
+  "about": "Keeps folders the same on several devices, directly between them.",
+  "solves": [
+    "keep a folder the same on two computers",
+    "sync files without a cloud account",
+    "sync my laptop and my desktop"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+  ],
+  "steps": [
+    "Install it on both devices.",
+    "Add each device to the other with its ID.",
+    "Share a folder and accept it on the other side."
+  ],
+  "watchOut": "If you delete a file on one device, it is deleted on the other too."
+}

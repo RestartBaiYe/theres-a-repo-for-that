@@ -1,0 +1,22 @@
+{
+  "name": "Cryptomator",
+  "repo": "cryptomator/cryptomator",
+  "about": "Encrypts files before they go to your cloud storage.",
+  "solves": [
+    "lock a folder in my cloud storage",
+    "encrypt files before I put them in Google Drive"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Create a vault inside your cloud folder.",
+    "Unlock it with your password.",
+    "Put files in the drive that appears."
+  ],
+  "watchOut": "Nobody can recover your password. Save the recovery key."
+}

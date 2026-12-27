@@ -1,0 +1,21 @@
+{
+  "name": "KDE Connect",
+  "repo": "KDE/kdeconnect-kde",
+  "about": "Connects your phone and computer: notifications, files, clipboard and remote control.",
+  "solves": [
+    "see phone notifications on my computer",
+    "use my phone as a mouse",
+    "share the clipboard between phone and computer"
+  ],
+  "runsOn": [
+    "Windows",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install it on both devices.",
+    "Connect both to the same Wi-Fi.",
+    "Pair them and choose what to share."
+  ]
+}

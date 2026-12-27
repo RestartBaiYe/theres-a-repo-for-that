@@ -1,0 +1,22 @@
+{
+  "name": "Immich",
+  "repo": "immich-app/immich",
+  "about": "Your own photo library with automatic phone backup, search and shared albums.",
+  "solves": [
+    "back up my phone photos at home",
+    "stop paying for photo storage",
+    "replace Google Photos",
+    "search my own photos by face or place"
+  ],
+  "runsOn": [
+    "your own server",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install it on a computer that stays on, with Docker.",
+    "Install the phone app and enter your server's address.",
+    "Turn on backup in the app."
+  ],
+  "watchOut": "Keep a second copy of your photos somewhere else. One computer is not a backup."
+}
