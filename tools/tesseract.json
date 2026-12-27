@@ -1,0 +1,21 @@
+{
+  "name": "Tesseract",
+  "repo": "tesseract-ocr/tesseract",
+  "about": "Reads the text in pictures. Supports more than 100 languages.",
+  "solves": [
+    "get the text out of many scanned pages",
+    "turn a picture into text on the command line"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "command line"
+  ],
+  "steps": [
+    "Install it for your system.",
+    "Run: tesseract picture.png result",
+    "Open result.txt."
+  ],
+  "watchOut": "It works best on clear, straight, printed text."
+}

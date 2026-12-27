@@ -1,0 +1,24 @@
+{
+  "name": "Stirling PDF",
+  "repo": "Stirling-Tools/Stirling-PDF",
+  "about": "Dozens of PDF tools in one place: merge, split, sign, compress, convert and more.",
+  "solves": [
+    "edit a PDF for free",
+    "merge PDF files",
+    "split a PDF",
+    "sign a PDF",
+    "make a PDF smaller",
+    "remove a password from a PDF I own"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "your own server"
+  ],
+  "steps": [
+    "Install the desktop app, or run it on your own server.",
+    "Pick the job you need.",
+    "Add your PDF and save the result."
+  ]
+}

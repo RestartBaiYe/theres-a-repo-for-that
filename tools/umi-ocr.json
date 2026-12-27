@@ -1,0 +1,18 @@
+{
+  "name": "Umi-OCR",
+  "repo": "hiroi-sora/Umi-OCR",
+  "about": "Reads text in screenshots, pictures and scanned PDFs, offline.",
+  "solves": [
+    "copy text from a picture without internet",
+    "make a scanned PDF searchable"
+  ],
+  "runsOn": [
+    "Windows",
+    "Linux"
+  ],
+  "steps": [
+    "Download it and unpack it.",
+    "Take a screenshot or drop files in.",
+    "Copy the text."
+  ]
+}
