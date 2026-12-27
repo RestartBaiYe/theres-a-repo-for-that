@@ -24,7 +24,8 @@ const pages = [
 function write(file: string, path: string, title: string, about: string) {
   const html = template
     .replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
-    .replace(/(<meta name="description" content=")[^"]*/, (_, start) => start + escape(about))
+    .replace(/(<meta property="og:title" content=")[^"]*/, (_, start) => start + escape(title))
+    .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, (_, start) => start + escape(about))
     .replace('<div id="root"></div>', () => `<div id="root">${renderToString(<App path={page(path)} />)}</div>`);
   mkdirSync(`dist/${file}`.replace(/\/[^/]*$/, ''), { recursive: true });
   writeFileSync(`dist/${file}`, html);
