@@ -1,0 +1,11 @@
+name: Report a problem
+description: A search went wrong, a tool does not work, or the site is broken
+labels: ["bug"]
+body:
+  - type: textarea
+    id: happened
+    attributes: { label: "What happened?", description: "For a bad search, write what you typed and which tool you expected." }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: "Your device and browser" }

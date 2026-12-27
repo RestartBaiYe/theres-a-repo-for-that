@@ -1,0 +1,18 @@
+name: Ask for a tool
+description: You want to do something and cannot find a free tool for it
+labels: ["wanted"]
+body:
+  - type: input
+    id: want
+    attributes: { label: "I want to...", description: "One sentence, in your own words." }
+    validations: { required: true }
+  - type: textarea
+    id: example
+    attributes: { label: "Give an example", description: "What do you have, and what should come out? Leave out anything private: this page is public." }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: "What do you use?", placeholder: "Windows 11, Android..." }
+  - type: textarea
+    id: tried
+    attributes: { label: "What did you try, and what was wrong with it?" }
