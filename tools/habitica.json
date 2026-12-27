@@ -1,6 +1,7 @@
 {
   "name": "Habitica",
   "repo": "HabitRPG/habitica",
+  "site": "https://habitica.com",
   "about": "Turns habits and tasks into a role-playing game.",
   "solves": [
     "build a daily habit",

@@ -1,6 +1,7 @@
 {
   "name": "Super Productivity",
   "repo": "super-productivity/super-productivity",
+  "site": "https://super-productivity.com",
   "about": "A to-do list with time tracking and focus timers.",
   "solves": [
     "plan my day and track my time",

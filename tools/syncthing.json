@@ -1,6 +1,7 @@
 {
   "name": "Syncthing",
   "repo": "syncthing/syncthing",
+  "site": "https://syncthing.net",
   "about": "Keeps folders the same on several devices, directly between them.",
   "solves": [
     "keep a folder the same on two computers",

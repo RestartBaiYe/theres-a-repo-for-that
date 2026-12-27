@@ -1,6 +1,7 @@
 {
   "name": "OBS Studio",
   "repo": "obsproject/obs-studio",
+  "site": "https://obsproject.com",
   "about": "Records or streams your screen, camera and sound.",
   "solves": [
     "record my screen",

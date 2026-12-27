@@ -1,6 +1,7 @@
 {
   "name": "Audacity",
   "repo": "audacity/audacity",
+  "site": "https://www.audacityteam.org",
   "about": "Records and edits sound.",
   "solves": [
     "cut an audio file",

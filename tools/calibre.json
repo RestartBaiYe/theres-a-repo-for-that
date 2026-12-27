@@ -1,6 +1,7 @@
 {
   "name": "calibre",
   "repo": "kovidgoyal/calibre",
+  "site": "https://calibre-ebook.com",
   "about": "Organises ebooks, converts them and sends them to your reader.",
   "solves": [
     "convert an ebook for my Kindle",

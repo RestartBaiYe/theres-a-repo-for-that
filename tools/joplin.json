@@ -1,6 +1,7 @@
 {
   "name": "Joplin",
   "repo": "laurent22/joplin",
+  "site": "https://joplinapp.org",
   "about": "Notes and to-do lists on all your devices, with sync and encryption.",
   "solves": [
     "take notes on my phone and computer",

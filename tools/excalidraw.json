@@ -1,6 +1,7 @@
 {
   "name": "Excalidraw",
   "repo": "excalidraw/excalidraw",
+  "site": "https://excalidraw.com",
   "about": "A whiteboard in your browser with a hand-drawn look.",
   "solves": [
     "draw a quick diagram",

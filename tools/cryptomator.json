@@ -1,6 +1,7 @@
 {
   "name": "Cryptomator",
   "repo": "cryptomator/cryptomator",
+  "site": "https://cryptomator.org",
   "about": "Encrypts files before they go to your cloud storage.",
   "solves": [
     "lock a folder in my cloud storage",

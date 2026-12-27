@@ -1,6 +1,7 @@
 {
   "name": "Spliit",
   "repo": "spliit-app/spliit",
+  "site": "https://spliit.app",
   "about": "Keeps track of shared costs in a group and shows who owes what.",
   "solves": [
     "split bills with friends",

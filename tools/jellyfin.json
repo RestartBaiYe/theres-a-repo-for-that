@@ -1,6 +1,7 @@
 {
   "name": "Jellyfin",
   "repo": "jellyfin/jellyfin",
+  "site": "https://jellyfin.org",
   "about": "Your own streaming service for the films, shows and music you have.",
   "solves": [
     "watch my own movies on my TV",

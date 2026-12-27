@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { PLACES, written } from '../src/tools';
 
-const KEYS = ['name', 'repo', 'about', 'solves', 'runsOn', 'steps', 'watchOut', 'triedBy'];
+const KEYS = ['name', 'repo', 'site', 'about', 'solves', 'runsOn', 'steps', 'watchOut', 'triedBy'];
 const SAFETY =
   `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; media-src blob: data:; form-action 'none'">`;
 const text = (value: unknown, most: number) => typeof value === 'string' && value.trim() === value && value.length > 0 && value.length <= most;
@@ -25,6 +25,7 @@ export function problems(id: string, tool: Record<string, any>): string[] {
   say(tool.triedBy === undefined || (Array.isArray(tool.triedBy) && tool.triedBy.length > 0 && tool.triedBy.every((t: any) =>
     /^[a-z\d](?:-?[a-z\d]){0,38}$/i.test(t.who) && text(t.on, 60) && /^20\d\d-(0[1-9]|1[0-2])$/.test(t.when))),
     '"triedBy" needs "who" (a GitHub name), "on" (such as "Windows 11") and "when" (such as "2027-01").');
+  say(tool.site === undefined || /^https:\/\/[^\s"<>]+$/.test(tool.site), '"site" must start with https://.');
   if (tool.repo === undefined) say(existsSync(`public/made/${id}/index.html`), `Add "repo", or build the tool in public/made/${id}/index.html.`);
   else say(/^[\w-]+\/[\w.-]+$/.test(tool.repo), '"repo" must look like owner/name, without https://github.com/.');
   return list;

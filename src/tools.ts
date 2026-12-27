@@ -8,6 +8,8 @@ export type ToolFile = {
   name: string;
   /** owner/name on GitHub. Left out for tools made here, which live in public/made/<file name>/. */
   repo?: string;
+  /** The official website, for people who do not use GitHub. */
+  site?: string;
   about: string;
   /** What a person would type, in plain words. Search uses these the most. */
   solves: string[];

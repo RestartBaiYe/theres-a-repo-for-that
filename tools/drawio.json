@@ -1,6 +1,7 @@
 {
   "name": "draw.io",
   "repo": "jgraph/drawio-desktop",
+  "site": "https://www.drawio.com",
   "about": "Makes flowcharts and other diagrams, and works offline.",
   "solves": [
     "make a flowchart",

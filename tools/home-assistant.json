@@ -1,6 +1,7 @@
 {
   "name": "Home Assistant",
   "repo": "home-assistant/core",
+  "site": "https://www.home-assistant.io",
   "about": "Controls smart devices from many brands in one place, at home.",
   "solves": [
     "control all my smart lights in one app",

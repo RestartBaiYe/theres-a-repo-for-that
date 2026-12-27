@@ -1,6 +1,7 @@
 {
   "name": "KDE Connect",
   "repo": "KDE/kdeconnect-kde",
+  "site": "https://kdeconnect.kde.org",
   "about": "Connects your phone and computer: notifications, files, clipboard and remote control.",
   "solves": [
     "see phone notifications on my computer",

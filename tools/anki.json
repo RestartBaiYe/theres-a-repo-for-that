@@ -1,6 +1,7 @@
 {
   "name": "Anki",
   "repo": "ankitects/anki",
+  "site": "https://apps.ankiweb.net",
   "about": "Flashcards that come back just before you would forget them.",
   "solves": [
     "remember what I study",

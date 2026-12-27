@@ -1,6 +1,7 @@
 {
   "name": "LocalSend",
   "repo": "localsend/localsend",
+  "site": "https://localsend.org",
   "about": "Sends files between phones and computers on the same Wi-Fi. No account and no internet needed.",
   "solves": [
     "send files from my phone to my laptop",

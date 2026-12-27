@@ -1,6 +1,7 @@
 {
   "name": "KeePassXC",
   "repo": "keepassxreboot/keepassxc",
+  "site": "https://keepassxc.org",
   "about": "Keeps your passwords in one locked file on your own computer and fills them in for you.",
   "solves": [
     "remember all my passwords",
