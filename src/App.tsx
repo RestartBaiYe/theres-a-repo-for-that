@@ -1,5 +1,6 @@
 import { GITHUB, page } from './links';
 import { AddTool } from './pages/AddTool';
+import { Browse } from './pages/Browse';
 import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
 import { Requests } from './pages/Requests';
@@ -11,6 +12,7 @@ function Page({ path }: { path: string }) {
   const [first = '', id = ''] = path.slice(page().length).split('/');
   if (!first) return <Home />;
   if (first === 'tool' && written.has(id)) return <ToolPage id={id} />;
+  if (first === 'browse') return <Browse />;
   if (first === 'add') return <AddTool />;
   if (first === 'requests') return <Requests />;
   return <NotFound />;
@@ -23,6 +25,7 @@ export function App({ path }: { path: string }) {
       <header className="top">
         <a className="brand" href={page()}>There's a Repo for That</a>
         <nav aria-label="Site">
+          <a href={page('browse/')}>Browse</a>
           <a href={page('requests/')}>Wanted tools</a>
           <a href={page('add/')}>Add a tool</a>
           <a href={GITHUB}>GitHub</a>

@@ -11,6 +11,7 @@ const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/"/g, '&quo
 
 const pages = [
   { path: '', title: "There's a Repo for That", about: 'Say what you want to do in plain words and find a free, open-source tool that does it.' },
+  { path: 'browse/', title: 'Browse free tools by topic', about: 'Free, open-source tools for files, photos, video, documents, studying and more, with simple steps.' },
   { path: 'add/', title: 'Add a tool', about: 'List a free, open-source tool so more people can find it.' },
   { path: 'requests/', title: 'Tools people want', about: 'Free tools people asked for and nobody has built yet.' },
   ...[...written].map(([id, tool]) => ({
