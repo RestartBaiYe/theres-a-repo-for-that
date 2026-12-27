@@ -1,0 +1,18 @@
+{
+  "name": "Collect email addresses",
+  "about": "Pulls every email address out of messages or any other text, and lists each one once.",
+  "solves": [
+    "get all the email addresses out of my messages",
+    "collect email addresses from text",
+    "extract emails from a file"
+  ],
+  "runsOn": [
+    "web browser"
+  ],
+  "steps": [
+    "Paste your text, or open saved messages.",
+    "Check the list.",
+    "Copy it."
+  ],
+  "watchOut": "Ask people before you add them to a mailing list."
+}

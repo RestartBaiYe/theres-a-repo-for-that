@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Keep this line exactly as it is. It stops the tool from sending anything over the internet. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; media-src blob: data:; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collect email addresses</title>
+<style>
+  body { font: 1rem/1.5 system-ui, sans-serif; color: #16213a; margin: 1.25rem; }
+  label { font-weight: 700; }
+  textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; margin: .4rem 0 1rem; padding: .6rem; border: 2px solid #55607a; border-radius: .5rem; }
+  button { font: inherit; font-weight: 700; color: #fff; background: #16213a; border: 0; border-radius: .5rem; padding: .6rem 1rem; cursor: pointer; }
+  button:disabled { background: #55607a; }
+</style>
+</head>
+<body>
+<label for="text">Paste your messages, a list or any other text</label>
+<textarea id="text" rows="5"></textarea>
+<p><label for="files">Or open saved messages and text files</label><br><input id="files" type="file" multiple accept=".txt,.eml,.csv,.html,.md,.json,.vcf"></p>
+<label for="found" id="count" role="status">No addresses yet</label>
+<textarea id="found" rows="5" readonly></textarea>
+<button id="copy" disabled>Copy the addresses</button>
+
+<script>
+  const get = (id) => document.getElementById(id);
+  let fromFiles = '';
+
+  // Every address once, in alphabetical order. Upper and lower case count as the same address.
+  function collectEmails(text) {
+    const found = text.match(/[\p{L}\p{N}._%+-]+@(?:[\p{L}\p{N}](?:[\p{L}\p{N}-]*[\p{L}\p{N}])?\.)+\p{L}{2,}/gu) ?? [];
+    return [...new Set(found.map((address) => address.toLowerCase().replace(/^\.+/, '')))].sort();
+  }
+
+  function show() {
+    const emails = collectEmails(get('text').value + '\n' + fromFiles);
+    get('found').value = emails.join('\n');
+    get('count').textContent = emails.length === 0 ? 'No addresses yet' : emails.length === 1 ? '1 address' : emails.length + ' addresses';
+    get('copy').disabled = !emails.length;
+    get('copy').textContent = 'Copy the addresses';
+  }
+
+  get('text').addEventListener('input', show);
+  get('files').addEventListener('change', async (event) => {
+    fromFiles = (await Promise.all([...event.target.files].map((file) => file.text()))).join('\n');
+    show();
+  });
+  get('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(get('found').value);
+      get('copy').textContent = 'Copied';
+    } catch {
+      get('found').select();
+      get('copy').textContent = 'Press Ctrl+C to copy';
+    }
+  });
+</script>
+</body>
+</html>
