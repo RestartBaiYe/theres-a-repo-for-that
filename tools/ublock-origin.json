@@ -1,0 +1,17 @@
+{
+  "name": "uBlock Origin",
+  "repo": "gorhill/uBlock",
+  "about": "Blocks ads, trackers and pop-ups in your browser.",
+  "solves": [
+    "block ads in my browser",
+    "stop pop-ups on websites"
+  ],
+  "runsOn": [
+    "browser extension"
+  ],
+  "steps": [
+    "Install it from your browser's add-on page.",
+    "Reload the page."
+  ],
+  "watchOut": "Chrome no longer supports it. Use it in Firefox, or use uBlock Origin Lite in Chrome."
+}
