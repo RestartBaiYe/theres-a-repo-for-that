@@ -1,0 +1,22 @@
+{
+  "name": "Logseq",
+  "repo": "logseq/logseq",
+  "about": "Notes as an outline, with links between pages and a daily journal.",
+  "solves": [
+    "write notes that link to each other",
+    "keep a daily journal with linked notes",
+    "organise what I am studying"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install it and choose a folder for your notes.",
+    "Write on today's page.",
+    "Type [[ to link to another page."
+  ]
+}

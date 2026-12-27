@@ -1,0 +1,22 @@
+{
+  "name": "Joplin",
+  "repo": "laurent22/joplin",
+  "about": "Notes and to-do lists on all your devices, with sync and encryption.",
+  "solves": [
+    "take notes on my phone and computer",
+    "replace Evernote",
+    "keep encrypted notes"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install it on your computer and phone.",
+    "Write a note.",
+    "Choose a sync service in the settings."
+  ]
+}

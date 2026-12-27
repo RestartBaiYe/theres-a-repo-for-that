@@ -1,0 +1,22 @@
+{
+  "name": "Anki",
+  "repo": "ankitects/anki",
+  "about": "Flashcards that come back just before you would forget them.",
+  "solves": [
+    "remember what I study",
+    "learn words in a new language",
+    "make flashcards for an exam"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Install Anki.",
+    "Make a deck, or download a shared one.",
+    "Review a little every day."
+  ]
+}

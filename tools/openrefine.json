@@ -1,0 +1,19 @@
+{
+  "name": "OpenRefine",
+  "repo": "OpenRefine/OpenRefine",
+  "about": "Finds and fixes messy data, such as one name spelled five ways.",
+  "solves": [
+    "clean up a messy spreadsheet",
+    "fix different spellings of the same name in a table"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Start it. It opens in your browser.",
+    "Load your file.",
+    "Use Cluster on a column to join similar values."
+  ]
+}

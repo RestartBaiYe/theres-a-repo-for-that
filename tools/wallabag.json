@@ -1,0 +1,17 @@
+{
+  "name": "wallabag",
+  "repo": "wallabag/wallabag",
+  "about": "Saves web pages without the clutter, to read later.",
+  "solves": [
+    "save articles to read later",
+    "replace Pocket"
+  ],
+  "runsOn": [
+    "your own server"
+  ],
+  "steps": [
+    "Install it on your own server or use a host.",
+    "Add the browser extension.",
+    "Save a page with one click."
+  ]
+}
