@@ -48,7 +48,7 @@ for (const [i, topic] of topics.entries()) {
         '-f', 'sort=stars', '-f', 'per_page=100', '-f', `page=${page}`]);
       list.push(...items.map((r) => ({
         id: r.node_id, nameWithOwner: r.full_name, description: r.description, stargazerCount: r.stargazers_count,
-        pushedAt: r.pushed_at, homepageUrl: r.homepage, licenseInfo: r.license, topics: r.topics,
+        pushedAt: r.pushed_at, licenseInfo: r.license, topics: r.topics,
       })));
       await sleep(Math.max(0, 2100 - (Date.now() - started)));
       if (items.length < 100) break;

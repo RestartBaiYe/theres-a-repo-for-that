@@ -19,6 +19,7 @@ All of it runs in the browser. There is no server.
 | `public/made/*/index.html` | Tools made here, one file each |
 | `data/github.json` | Collected by `npm run collect`. Never edit it by hand |
 | `data/topics.txt` | The GitHub topics we collect from |
+| `data/not-listed.txt` | Projects we never collect, such as password stealers |
 | `data/same-meaning.json` | Groups of words that mean the same |
 | `data/questions.json` | Real questions with a known answer, for `npm run score` |
 | `scripts/` | Collecting from GitHub, and publishing the drafted issues |

@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 // Turns one project found by collect.mjs into one line of data/github.json, or null if people cannot simply use it.
 
 const FILES = {
@@ -15,10 +17,13 @@ const TOPICS = {
 // Lists, courses and building blocks for programmers are useful, but they are not tools you can open and use.
 const NOT_A_TOOL = /^(awesome|awesome-list|list|tutorial|course|interview.*|cheatsheet|boilerplate|starter.*|template|ui-components|component-library|sdk|dataset|roadmap)$/;
 // Tools mostly used against other people or to get paid things for free.
-const NOT_LISTED = /^(malware|trojan|rat|keylogger|stealer|botnet|ddos|phishing|crack|cracked|keygen|cheat|cheats|game-hacking|hacktool|porn|nsfw)$/;
+const NOT_LISTED = /^(malware|trojan|rat|keylogger|stealer|botnet|ddos|phishing|crack|cracked|keygen|cheat|cheats|game-hacking|hacktool|hacking-tools?|brute-?force.*|password-cracking|exploitation|post-exploitation|red-team|c2|osint-tools?|porn.*|nsfw|hentai|e-hentai|exhentai|adult)$/;
+const NOT_LISTED_PROJECTS = new Set(
+  readFileSync(new URL('../data/not-listed.txt', import.meta.url), 'utf8').toLowerCase().split(/\r?\n/).filter((line) => line && !line.startsWith('#')),
+);
 
-export const mayBeTool = ({ description, licenseInfo, topics }) =>
-  Boolean(description && licenseInfo) && !topics.some((topic) => NOT_A_TOOL.test(topic) || NOT_LISTED.test(topic));
+export const mayBeTool = ({ nameWithOwner, description, licenseInfo, topics }) =>
+  Boolean(description && licenseInfo) && !NOT_LISTED_PROJECTS.has(nameWithOwner.toLowerCase()) && !topics.some((topic) => NOT_A_TOOL.test(topic) || NOT_LISTED.test(topic));
 
 export function toTool(repo) {
   if (!mayBeTool(repo)) return null;
@@ -37,6 +42,5 @@ export function toTool(repo) {
     runsOn,
     stars: repo.stargazerCount,
     updated: repo.pushedAt.slice(0, 7),
-    ...(/^https:\/\//.test(repo.homepageUrl ?? '') && { site: repo.homepageUrl }),
   };
 }

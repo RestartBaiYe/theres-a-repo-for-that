@@ -1,0 +1,22 @@
+# Projects we do not collect, one per line. For tools that are mostly used against other people,
+# to break into accounts, to get paid things for free, or that are only for adults.
+# Topics that always mean this are in scripts/to-tool.mjs.
+BadKiko/steam-online-fix-launcher
+danieltyukov/studocuhack
+developeranaz/MEGA-INDEX-CLOUDFLARE
+DevLARLEY/WidevineProxy2
+ComicSparks/jasmine
+EchterAlsFake/Porn_Fetch
+EhTagTranslation/EhSyringe
+helloyanis/age-verification-bypass
+iojw/socialscan
+jiangtian616/JHenTai
+moonD4rk/HackBrowserData
+mufeedvh/pdfrip
+nickvourd/Supernova
+qeeqbox/social-analyzer
+S3cur3Th1sSh1t/WinPwn
+samsesh/SocialBox-Termux
+sherlock-project/sherlock
+soxoj/maigret
+xiaojieonly/Ehviewer_CN_SXJ
