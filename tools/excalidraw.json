@@ -1,0 +1,18 @@
+{
+  "name": "Excalidraw",
+  "repo": "excalidraw/excalidraw",
+  "about": "A whiteboard in your browser with a hand-drawn look.",
+  "solves": [
+    "draw a quick diagram",
+    "draw together with someone online",
+    "make a sketch for a presentation"
+  ],
+  "runsOn": [
+    "web browser"
+  ],
+  "steps": [
+    "Open excalidraw.com.",
+    "Draw.",
+    "Export a picture, or share a link to draw together."
+  ]
+}

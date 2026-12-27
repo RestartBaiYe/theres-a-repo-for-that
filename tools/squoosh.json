@@ -1,0 +1,18 @@
+{
+  "name": "Squoosh",
+  "repo": "GoogleChromeLabs/squoosh",
+  "about": "Makes pictures smaller in your browser and shows the difference side by side.",
+  "solves": [
+    "make a photo smaller for a form",
+    "compress a picture for a website",
+    "convert a picture to WebP"
+  ],
+  "runsOn": [
+    "web browser"
+  ],
+  "steps": [
+    "Open squoosh.app.",
+    "Drop in a picture.",
+    "Choose a format and quality, then download."
+  ]
+}

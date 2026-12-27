@@ -1,0 +1,21 @@
+{
+  "name": "draw.io",
+  "repo": "jgraph/drawio-desktop",
+  "about": "Makes flowcharts and other diagrams, and works offline.",
+  "solves": [
+    "make a flowchart",
+    "draw a network diagram",
+    "replace Visio"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "web browser"
+  ],
+  "steps": [
+    "Install the desktop app or open the website.",
+    "Pick a template or a blank page.",
+    "Drag shapes in and connect them."
+  ]
+}

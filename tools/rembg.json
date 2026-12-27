@@ -1,0 +1,19 @@
+{
+  "name": "rembg",
+  "repo": "danielgatis/rembg",
+  "about": "Cuts out the background of pictures on your own computer. Uses the command line.",
+  "solves": [
+    "remove the background from a photo"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "command line"
+  ],
+  "steps": [
+    "Install it with Python, as its page shows.",
+    "Run: rembg i input.png output.png",
+    "Open output.png."
+  ]
+}

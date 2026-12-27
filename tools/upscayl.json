@@ -1,0 +1,22 @@
+{
+  "name": "Upscayl",
+  "repo": "upscayl/upscayl",
+  "about": "Makes small or soft pictures larger and sharper, on your own computer.",
+  "solves": [
+    "make a small photo bigger",
+    "make a blurry photo sharper",
+    "improve low resolution pictures",
+    "enlarge an image without losing quality"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install Upscayl.",
+    "Choose a picture and a folder for the result.",
+    "Pick a style and start."
+  ],
+  "watchOut": "Needs a graphics card that supports Vulkan. It guesses detail, so faces and text can come out wrong."
+}
