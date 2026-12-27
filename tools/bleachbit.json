@@ -1,0 +1,19 @@
+{
+  "name": "BleachBit",
+  "repo": "bleachbit/bleachbit",
+  "about": "Removes caches, logs and other leftovers.",
+  "solves": [
+    "clean temporary files on my computer",
+    "clear the cache of all my browsers"
+  ],
+  "runsOn": [
+    "Windows",
+    "Linux"
+  ],
+  "steps": [
+    "Install it.",
+    "Tick what to clean and press Preview.",
+    "Read the list, then clean."
+  ],
+  "watchOut": "Cleaning is permanent, and it can remove saved logins if you tick them."
+}

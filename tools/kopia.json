@@ -1,0 +1,20 @@
+{
+  "name": "Kopia",
+  "repo": "kopia/kopia",
+  "about": "Makes encrypted backups with history to a disk or to the cloud.",
+  "solves": [
+    "back up my computer automatically",
+    "keep old versions of my files"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install KopiaUI.",
+    "Choose where backups go.",
+    "Add a folder and a schedule."
+  ],
+  "watchOut": "Try restoring one file, so you know it works."
+}

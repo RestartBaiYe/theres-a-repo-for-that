@@ -1,0 +1,20 @@
+{
+  "name": "Ventoy",
+  "repo": "ventoy/Ventoy",
+  "about": "Makes a USB stick that can start any system image you copy onto it.",
+  "solves": [
+    "put several operating systems on one USB stick",
+    "install Linux from a USB stick",
+    "make a bootable USB drive"
+  ],
+  "runsOn": [
+    "Windows",
+    "Linux"
+  ],
+  "steps": [
+    "Run Ventoy and choose your USB stick.",
+    "Copy ISO files onto the stick.",
+    "Start the computer from the stick and pick one."
+  ],
+  "watchOut": "Installing Ventoy erases the USB stick."
+}

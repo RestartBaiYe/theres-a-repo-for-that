@@ -1,0 +1,22 @@
+{
+  "name": "Czkawka",
+  "repo": "qarmin/czkawka",
+  "about": "Finds duplicate files, similar pictures, empty folders and big files, so you can delete what you do not need.",
+  "solves": [
+    "find duplicate photos on my computer",
+    "delete duplicate files",
+    "find photos that look almost the same",
+    "free up space on my computer"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Download it from the releases page and open it.",
+    "Add the folders to look in.",
+    "Choose what to find, start the search, and check the list before deleting."
+  ],
+  "watchOut": "Deleting is permanent unless you choose the trash in the settings."
+}

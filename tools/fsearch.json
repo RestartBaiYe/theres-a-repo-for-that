@@ -1,0 +1,16 @@
+{
+  "name": "FSearch",
+  "repo": "cboxdoerfer/fsearch",
+  "about": "Finds files by name as you type, on Linux.",
+  "solves": [
+    "find a file by name instantly on Linux"
+  ],
+  "runsOn": [
+    "Linux"
+  ],
+  "steps": [
+    "Install it from your package manager or its page.",
+    "Add the folders to search.",
+    "Type part of the name."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "SquirrelDisk",
+  "repo": "adileo/squirreldisk",
+  "about": "Shows your disk as a chart, so the biggest folders stand out.",
+  "solves": [
+    "see what is filling up my disk",
+    "find the biggest folders on my computer",
+    "my hard drive is full"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install it.",
+    "Pick a disk to scan.",
+    "Click a slice to look inside."
+  ],
+  "watchOut": "Do not delete files in system folders if you are not sure what they are."
+}

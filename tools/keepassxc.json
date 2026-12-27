@@ -1,0 +1,21 @@
+{
+  "name": "KeePassXC",
+  "repo": "keepassxreboot/keepassxc",
+  "about": "Keeps your passwords in one locked file on your own computer and fills them in for you.",
+  "solves": [
+    "remember all my passwords",
+    "store passwords without the cloud",
+    "stop using the same password everywhere"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install it and create a database with a strong main password.",
+    "Add your accounts.",
+    "Install the browser extension to fill in passwords."
+  ],
+  "watchOut": "Nobody can recover your main password. Back up the database file."
+}
