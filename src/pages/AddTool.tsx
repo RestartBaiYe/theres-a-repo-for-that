@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { addFile } from '../links';
-import { PLACES, written, type Place, type ToolFile } from '../tools';
+import { GROUPS, PLACES, written, type Group, type Place } from '../tools';
 
 const lines = (text: string) => text.split('\n').map((line) => line.trim()).filter(Boolean);
 export const readRepo = (text: string) =>
@@ -13,6 +13,7 @@ export function AddTool() {
   const [name, setName] = useState('');
   const [about, setAbout] = useState('');
   const [solves, setSolves] = useState('');
+  const [group, setGroup] = useState<Group | ''>('');
   const [steps, setSteps] = useState('');
   const [runsOn, setRunsOn] = useState<Place[]>([]);
 
@@ -31,8 +32,8 @@ export function AddTool() {
     : known ? `${known[1].name} is already listed.`
     : name && !id ? 'The name needs at least one letter from A to Z or a number.'
     : '';
-  const tool: ToolFile = { name: name.trim(), repo, about: about.trim(), solves: lines(solves), runsOn, steps: lines(steps) };
-  const ready = !problem && repo && id && tool.about && tool.solves.length && runsOn.length && tool.steps.length;
+  const tool = { name: name.trim(), repo, about: about.trim(), group, solves: lines(solves), runsOn, steps: lines(steps) };
+  const ready = !problem && repo && id && tool.about && group && tool.solves.length && runsOn.length && tool.steps.length;
 
   return (
     <article className="wide">
@@ -50,6 +51,13 @@ export function AddTool() {
           What would someone type to find it?
           <small>One per line, in plain words. For example: split bills with friends</small>
           <textarea required rows={4} value={solves} onChange={(e) => setSolves(e.target.value)} />
+        </label>
+        <label>
+          Topic
+          <select required value={group} onChange={(e) => setGroup(e.target.value as Group)}>
+            <option value="" disabled>Choose one</option>
+            {GROUPS.map((name) => <option key={name}>{name}</option>)}
+          </select>
         </label>
         <fieldset>
           <legend>Where does it run?</legend>
