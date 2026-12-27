@@ -26,7 +26,7 @@ export function App({ path }: { path: string }) {
         <a className="brand" href={page()}>There's a Repo for That</a>
         <nav aria-label="Site">
           <a href={page('browse/')}>Browse</a>
-          <a href={page('requests/')}>Wanted tools</a>
+          <a href={page('requests/')}>Wanted</a>
           <a href={page('add/')}>Add a tool</a>
           <a href={GITHUB}>GitHub</a>
         </nav>

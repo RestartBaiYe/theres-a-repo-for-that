@@ -38,7 +38,7 @@ a { color: var(--blue); text-underline-offset: 0.18em; }
 
 /* The search box is the headline: a sentence the visitor finishes. */
 .ask { background: var(--yellow); padding: clamp(1.5rem, 6vh, 4.5rem) var(--edge) clamp(1.75rem, 5vh, 3.25rem); }
-.ask form { font-size: clamp(2.1rem, 6.4vw, 5rem); font-weight: 800; letter-spacing: -0.02em; }
+.ask form { font-size: clamp(1.75rem, 6.4vw, 5rem); font-weight: 800; letter-spacing: -0.02em; }
 .ask label { display: block; }
 .ask input {
   font: inherit; letter-spacing: inherit; color: var(--ink); width: 100%; padding: 0 0 0.08em; background: none;
