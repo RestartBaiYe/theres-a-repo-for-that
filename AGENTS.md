@@ -7,9 +7,9 @@ For people and for AI coding tools. Read this before you change code.
 1. `src/useFinder.ts` starts with the write-ups in `tools/`, then loads `data/github.json`, the big list collected from GitHub.
 2. `src/tools.ts` joins both lists. A project that has a write-up is never listed twice.
 3. `src/search.ts` drops filler words ("is there an app to"), shortens the rest to a stem, adds words from `data/same-meaning.json`, and ranks tools. A tool that covers more of the question wins, then popular tools.
-4. `src/pages/Home.tsx` says "There's a repo for that." only if a tool covers more than half of the question.
+4. `src/pages/Home.tsx` leaves out what does not run on the chosen device, and says "There's a repo for that." only if a tool covers more than half of the question.
 
-All of it runs in the browser. There is no server.
+All of it runs in the browser. There is no server. `npm run build` writes every page as HTML, so search engines can read it.
 
 ## Where things are
 
