@@ -1,0 +1,22 @@
+{
+  "name": "RustDesk",
+  "repo": "rustdesk/rustdesk",
+  "about": "Lets you see and control another computer over the internet.",
+  "solves": [
+    "help my parents with their computer from far away",
+    "control my computer from another place",
+    "replace TeamViewer"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+  ],
+  "steps": [
+    "Install it on both computers.",
+    "Ask the other person for their ID and password.",
+    "Enter them and connect."
+  ],
+  "watchOut": "Never let a stranger who calls you connect. That is a common scam."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PowerToys",
+  "repo": "microsoft/PowerToys",
+  "about": "A set of small helpers for Windows, made by Microsoft.",
+  "solves": [
+    "rename many files at once on Windows",
+    "keep a window always on top",
+    "pick a colour from my screen",
+    "arrange windows side by side",
+    "change what a keyboard key does"
+  ],
+  "runsOn": [
+    "Windows"
+  ],
+  "steps": [
+    "Install PowerToys.",
+    "Turn on the helpers you want.",
+    "Use the shortcut shown next to each one."
+  ]
+}

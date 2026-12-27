@@ -1,0 +1,19 @@
+{
+  "name": "Deskflow",
+  "repo": "deskflow/deskflow",
+  "about": "Lets one mouse and keyboard control several computers on your network.",
+  "solves": [
+    "use one mouse and keyboard with two computers",
+    "copy on one computer and paste on another"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install it on both computers.",
+    "Make the one with the keyboard the server.",
+    "Place the other screen in the layout and connect."
+  ]
+}

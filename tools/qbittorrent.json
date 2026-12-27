@@ -1,0 +1,19 @@
+{
+  "name": "qBittorrent",
+  "repo": "qbittorrent/qBittorrent",
+  "about": "A torrent app without ads.",
+  "solves": [
+    "download torrents without ads"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install it.",
+    "Open a torrent file or link.",
+    "Choose where to save."
+  ],
+  "watchOut": "Only download what you are allowed to."
+}

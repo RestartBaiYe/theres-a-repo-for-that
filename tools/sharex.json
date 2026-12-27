@@ -1,0 +1,20 @@
+{
+  "name": "ShareX",
+  "repo": "ShareX/ShareX",
+  "about": "Takes screenshots and recordings, and lets you mark them up or read the text in them.",
+  "solves": [
+    "take better screenshots on Windows",
+    "take a screenshot of a whole scrolling page",
+    "record a part of my screen as a GIF",
+    "copy text from a picture on my screen",
+    "draw arrows on a screenshot"
+  ],
+  "runsOn": [
+    "Windows"
+  ],
+  "steps": [
+    "Install ShareX.",
+    "Press the shortcut shown in its hotkey settings.",
+    "Select an area, and edit or save it."
+  ]
+}

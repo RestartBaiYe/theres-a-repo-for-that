@@ -1,0 +1,23 @@
+{
+  "name": "scrcpy",
+  "repo": "Genymobile/scrcpy",
+  "about": "Shows your Android phone on your computer and lets you use it with your mouse and keyboard.",
+  "solves": [
+    "control my Android phone from my computer",
+    "show my phone screen on my laptop",
+    "use my phone when its screen is broken",
+    "record my Android screen from a computer"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "command line"
+  ],
+  "steps": [
+    "Turn on USB debugging in the phone's developer options.",
+    "Connect the phone with a cable.",
+    "Unpack scrcpy and run it."
+  ],
+  "watchOut": "If the screen is already broken, it only works if USB debugging was turned on before."
+}
