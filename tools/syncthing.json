@@ -11,8 +11,7 @@
   "runsOn": [
     "Windows",
     "Mac",
-    "Linux",
-    "Android"
+    "Linux"
   ],
   "steps": [
     "Install it on both devices.",
