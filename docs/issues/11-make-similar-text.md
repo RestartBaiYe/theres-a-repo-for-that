@@ -9,7 +9,7 @@ Someone [asked for this](https://softwarerecs.stackexchange.com/q/39903) and nev
 
 Open several text files and show the passages that appear in more than one, next to each other.
 
-Build it as one HTML file in `public/made/similar-text/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#make-a-tool-here) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
+Build it as one HTML file in `public/made/similar-text/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#with-code) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
 
 ## Done when
 

@@ -9,7 +9,7 @@ Someone [asked for this](https://softwarerecs.stackexchange.com/q/25706) and nev
 
 Let people type the size of two or three groups and their overlaps, and draw circles whose areas match. Say so when the numbers cannot be drawn exactly. Four groups are a bonus.
 
-Build it as one HTML file in `public/made/venn-diagram/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#make-a-tool-here) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
+Build it as one HTML file in `public/made/venn-diagram/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#with-code) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
 
 ## Done when
 

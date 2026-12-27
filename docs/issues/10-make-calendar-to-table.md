@@ -9,7 +9,7 @@ Someone [asked for this](https://softwarerecs.stackexchange.com/q/23557) and nev
 
 Every calendar app can export an `.ics` file, but it is hard to read. Open one and show its events as a table, with a button to save it as a CSV file for a spreadsheet.
 
-Build it as one HTML file in `public/made/calendar-to-table/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#make-a-tool-here) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
+Build it as one HTML file in `public/made/calendar-to-table/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#with-code) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
 
 ## Done when
 

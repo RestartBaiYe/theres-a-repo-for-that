@@ -9,7 +9,7 @@ People look for help with money and small businesses, and we have few or no writ
 
 1. Find three free, open-source tools that people without technical knowledge could use. Think of someone who wants to send an invoice or track what they spend.
 2. Install each one and do a real task with it.
-3. Add one file per tool in `tools/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#write-up-a-tool) shows, with yourself in `triedBy`.
+3. Add one file per tool in `tools/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#without-code) shows, with yourself in `triedBy`.
 
 Already there: Actual Budget and Spliit.
 

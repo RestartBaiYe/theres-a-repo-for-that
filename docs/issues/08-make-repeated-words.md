@@ -9,7 +9,7 @@ Someone [asked for this](https://softwarerecs.stackexchange.com/q/11423) and nev
 
 People who write want to see words they use too often, or twice close together. Let them paste a text, then list repeated words with how often each one appears, and mark words that come back within a few sentences.
 
-Build it as one HTML file in `public/made/repeated-words/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#make-a-tool-here) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
+Build it as one HTML file in `public/made/repeated-words/`, as [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md#with-code) shows. Look for an existing free tool first. If a good one exists, write that one up instead: it counts just the same.
 
 ## Done when
 
