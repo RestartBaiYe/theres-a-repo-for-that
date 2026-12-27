@@ -1,0 +1,21 @@
+{
+  "name": "LosslessCut",
+  "repo": "mifi/lossless-cut",
+  "about": "Cuts and joins videos in seconds, because it does not re-encode them.",
+  "solves": [
+    "cut a part out of a long video",
+    "trim a video without losing quality",
+    "join video clips quickly"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Drop a video into the window.",
+    "Mark the start and end of the part to keep.",
+    "Export."
+  ],
+  "watchOut": "Cuts can land slightly before the point you chose."
+}

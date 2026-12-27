@@ -1,0 +1,17 @@
+{
+  "name": "Cap",
+  "repo": "CapSoftware/Cap",
+  "about": "Records your screen and gives you a link to share.",
+  "solves": [
+    "record my screen and share a link"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac"
+  ],
+  "steps": [
+    "Install Cap.",
+    "Record your screen.",
+    "Share the link or save the video."
+  ]
+}

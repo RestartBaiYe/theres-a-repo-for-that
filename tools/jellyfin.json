@@ -1,0 +1,17 @@
+{
+  "name": "Jellyfin",
+  "repo": "jellyfin/jellyfin",
+  "about": "Your own streaming service for the films, shows and music you have.",
+  "solves": [
+    "watch my own movies on my TV",
+    "stream my videos to my phone"
+  ],
+  "runsOn": [
+    "your own server"
+  ],
+  "steps": [
+    "Install it on the computer that has your files.",
+    "Add your folders as libraries.",
+    "Open it from an app or browser on another device."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "OBS Studio",
+  "repo": "obsproject/obs-studio",
+  "about": "Records or streams your screen, camera and sound.",
+  "solves": [
+    "record my screen",
+    "record my screen with my webcam",
+    "record a lecture with sound",
+    "stream my screen live"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Install OBS and run the setup wizard.",
+    "Add a source: a screen, a window or your camera.",
+    "Press Start Recording."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ScreenToGif",
+  "repo": "NickeManarin/ScreenToGif",
+  "about": "Records a part of your screen and lets you edit it before saving it as a GIF.",
+  "solves": [
+    "record my screen and make a GIF",
+    "show a bug in a short animation"
+  ],
+  "runsOn": [
+    "Windows"
+  ],
+  "steps": [
+    "Open the recorder.",
+    "Place the frame and record.",
+    "Remove frames you do not need, and save."
+  ]
+}

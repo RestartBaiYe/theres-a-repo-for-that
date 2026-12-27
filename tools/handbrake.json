@@ -1,0 +1,20 @@
+{
+  "name": "HandBrake",
+  "repo": "HandBrake/HandBrake",
+  "about": "Turns almost any video into a smaller or more widely supported file.",
+  "solves": [
+    "make a video file smaller",
+    "convert a video to MP4",
+    "video is too big to send"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Open a video.",
+    "Pick a preset, such as Fast 1080p30.",
+    "Press Start Encode."
+  ]
+}

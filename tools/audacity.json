@@ -1,0 +1,21 @@
+{
+  "name": "Audacity",
+  "repo": "audacity/audacity",
+  "about": "Records and edits sound.",
+  "solves": [
+    "cut an audio file",
+    "remove noise from a recording",
+    "record my voice",
+    "join two songs"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "steps": [
+    "Open or record a sound.",
+    "Select the part to change.",
+    "Pick an effect or cut it, then export."
+  ]
+}

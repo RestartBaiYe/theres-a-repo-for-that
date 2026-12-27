@@ -1,0 +1,22 @@
+{
+  "name": "yt-dlp",
+  "repo": "yt-dlp/yt-dlp",
+  "about": "Saves videos and sound from many websites, using the command line.",
+  "solves": [
+    "save an online video to watch offline",
+    "download a lecture to watch without internet",
+    "save only the sound of a video"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "command line"
+  ],
+  "steps": [
+    "Download it from the releases page.",
+    "Open a terminal in that folder.",
+    "Run: yt-dlp followed by the link."
+  ],
+  "watchOut": "Follow the website's rules and copyright law."
+}
