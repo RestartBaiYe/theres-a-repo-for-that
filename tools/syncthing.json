@@ -3,6 +3,7 @@
   "repo": "syncthing/syncthing",
   "site": "https://syncthing.net",
   "about": "Keeps folders the same on several devices, directly between them.",
+  "group": "Files and sharing",
   "solves": [
     "keep a folder the same on two computers",
     "sync files without a cloud account",

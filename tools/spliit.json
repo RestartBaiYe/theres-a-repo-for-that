@@ -3,6 +3,7 @@
   "repo": "spliit-app/spliit",
   "site": "https://spliit.app",
   "about": "Keeps track of shared costs in a group and shows who owes what.",
+  "group": "Home, money and habits",
   "solves": [
     "split bills with friends",
     "share expenses on a trip",

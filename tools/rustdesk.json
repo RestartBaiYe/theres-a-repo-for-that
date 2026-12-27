@@ -2,6 +2,7 @@
   "name": "RustDesk",
   "repo": "rustdesk/rustdesk",
   "about": "Lets you see and control another computer over the internet.",
+  "group": "Your computer",
   "solves": [
     "help my parents with their computer from far away",
     "control my computer from another place",

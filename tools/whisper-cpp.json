@@ -2,6 +2,7 @@
   "name": "whisper.cpp",
   "repo": "ggml-org/whisper.cpp",
   "about": "Turns recordings into text on your own computer. For people who are comfortable with the command line.",
+  "group": "Video and sound",
   "solves": [
     "turn speech into text offline",
     "write down what was said in a recording",

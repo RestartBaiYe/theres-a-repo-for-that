@@ -3,6 +3,7 @@
   "repo": "audacity/audacity",
   "site": "https://www.audacityteam.org",
   "about": "Records and edits sound.",
+  "group": "Video and sound",
   "solves": [
     "cut an audio file",
     "remove noise from a recording",

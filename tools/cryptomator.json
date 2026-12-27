@@ -3,6 +3,7 @@
   "repo": "cryptomator/cryptomator",
   "site": "https://cryptomator.org",
   "about": "Encrypts files before they go to your cloud storage.",
+  "group": "Privacy and safety",
   "solves": [
     "lock a folder in my cloud storage",
     "encrypt files before I put them in Google Drive"

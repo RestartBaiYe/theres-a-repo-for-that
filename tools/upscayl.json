@@ -2,6 +2,7 @@
   "name": "Upscayl",
   "repo": "upscayl/upscayl",
   "about": "Makes small or soft pictures larger and sharper, on your own computer.",
+  "group": "Photos and drawing",
   "solves": [
     "make a small photo bigger",
     "make a blurry photo sharper",

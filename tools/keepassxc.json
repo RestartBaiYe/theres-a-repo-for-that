@@ -3,6 +3,7 @@
   "repo": "keepassxreboot/keepassxc",
   "site": "https://keepassxc.org",
   "about": "Keeps your passwords in one locked file on your own computer and fills them in for you.",
+  "group": "Privacy and safety",
   "solves": [
     "remember all my passwords",
     "store passwords without the cloud",

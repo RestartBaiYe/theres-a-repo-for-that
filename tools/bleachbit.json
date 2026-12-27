@@ -2,6 +2,7 @@
   "name": "BleachBit",
   "repo": "bleachbit/bleachbit",
   "about": "Removes caches, logs and other leftovers.",
+  "group": "Your computer",
   "solves": [
     "clean temporary files on my computer",
     "clear the cache of all my browsers"

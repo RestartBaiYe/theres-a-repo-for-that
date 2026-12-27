@@ -2,6 +2,7 @@
   "name": "PowerToys",
   "repo": "microsoft/PowerToys",
   "about": "A set of small helpers for Windows, made by Microsoft.",
+  "group": "Your computer",
   "solves": [
     "rename many files at once on Windows",
     "keep a window always on top",

@@ -3,6 +3,12 @@ export const PLACES = [
 ] as const;
 export type Place = (typeof PLACES)[number];
 
+export const GROUPS = [
+  'Files and sharing', 'Photos and drawing', 'Video and sound', 'Documents and reading',
+  'Notes and studying', 'Your computer', 'Privacy and safety', 'Home, money and habits',
+] as const;
+export type Group = (typeof GROUPS)[number];
+
 /** One file in tools/. The file name is its address on the site. */
 export type ToolFile = {
   name: string;
@@ -11,6 +17,8 @@ export type ToolFile = {
   /** The official website, for people who do not use GitHub. */
   site?: string;
   about: string;
+  /** Where it is listed on the Browse page. */
+  group: Group;
   /** What a person would type, in plain words. Search uses these the most. */
   solves: string[];
   runsOn: Place[];
@@ -41,6 +49,18 @@ const files = import.meta.glob<ToolFile>('../tools/*.json', { eager: true, impor
 export const written = new Map(
   Object.entries(files).map(([path, tool]) => [path.replace(/^.*\/|\.json$/g, ''), tool]),
 );
+
+export const DEVICES = ['Windows', 'Mac', 'Linux', 'Android', 'iPhone'] as const;
+export type Device = (typeof DEVICES)[number];
+
+/** Tools in the web browser run on every device. Browser extensions and the command line are for computers. */
+export function runsFor(tool: Pick<Tool, 'runsOn'>, device: Device): boolean {
+  const phone = device === 'Android' || device === 'iPhone';
+  return tool.runsOn.some((place) =>
+    place === device || place === 'web browser' || (!phone && place === 'browser extension')
+    // Many command line projects only say that they are one, so do not hide those.
+    || (!phone && place === 'command line' && !tool.runsOn.some((other) => (DEVICES as readonly Place[]).includes(other))));
+}
 
 /** Joins the written-up tools with the ones collected from GitHub, without listing any tool twice. */
 export function joinTools(collected: Collected[]): Tool[] {

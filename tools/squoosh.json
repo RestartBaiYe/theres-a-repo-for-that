@@ -3,6 +3,7 @@
   "repo": "GoogleChromeLabs/squoosh",
   "site": "https://squoosh.app",
   "about": "Makes pictures smaller in your browser and shows the difference side by side.",
+  "group": "Photos and drawing",
   "solves": [
     "make a photo smaller for a form",
     "compress a picture for a website",

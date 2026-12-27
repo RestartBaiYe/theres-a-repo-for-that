@@ -2,6 +2,7 @@
   "name": "Czkawka",
   "repo": "qarmin/czkawka",
   "about": "Finds duplicate files, similar pictures, empty folders and big files, so you can delete what you do not need.",
+  "group": "Files and sharing",
   "solves": [
     "find duplicate photos on my computer",
     "delete duplicate files",

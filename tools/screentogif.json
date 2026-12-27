@@ -2,6 +2,7 @@
   "name": "ScreenToGif",
   "repo": "NickeManarin/ScreenToGif",
   "about": "Records a part of your screen and lets you edit it before saving it as a GIF.",
+  "group": "Video and sound",
   "solves": [
     "record my screen and make a GIF",
     "show a bug in a short animation"

@@ -2,6 +2,7 @@
   "name": "rembg",
   "repo": "danielgatis/rembg",
   "about": "Cuts out the background of pictures on your own computer. Uses the command line.",
+  "group": "Photos and drawing",
   "solves": [
     "remove the background from a photo"
   ],

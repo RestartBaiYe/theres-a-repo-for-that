@@ -2,6 +2,7 @@
   "name": "scrcpy",
   "repo": "Genymobile/scrcpy",
   "about": "Shows your Android phone on your computer and lets you use it with your mouse and keyboard.",
+  "group": "Your computer",
   "solves": [
     "control my Android phone from my computer",
     "show my phone screen on my laptop",

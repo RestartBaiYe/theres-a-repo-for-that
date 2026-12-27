@@ -3,6 +3,7 @@
   "repo": "immich-app/immich",
   "site": "https://immich.app",
   "about": "Your own photo library with automatic phone backup, search and shared albums.",
+  "group": "Photos and drawing",
   "solves": [
     "back up my phone photos at home",
     "stop paying for photo storage",

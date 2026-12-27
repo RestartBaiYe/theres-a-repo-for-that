@@ -3,6 +3,7 @@
   "repo": "home-assistant/core",
   "site": "https://www.home-assistant.io",
   "about": "Controls smart devices from many brands in one place, at home.",
+  "group": "Home, money and habits",
   "solves": [
     "control all my smart lights in one app",
     "make my smart home work without the cloud"

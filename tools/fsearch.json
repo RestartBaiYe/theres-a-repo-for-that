@@ -2,6 +2,7 @@
   "name": "FSearch",
   "repo": "cboxdoerfer/fsearch",
   "about": "Finds files by name as you type, on Linux.",
+  "group": "Files and sharing",
   "solves": [
     "find a file by name instantly on Linux"
   ],

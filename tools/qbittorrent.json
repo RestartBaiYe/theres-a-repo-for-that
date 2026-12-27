@@ -2,6 +2,7 @@
   "name": "qBittorrent",
   "repo": "qbittorrent/qBittorrent",
   "about": "A torrent app without ads.",
+  "group": "Files and sharing",
   "solves": [
     "download torrents without ads"
   ],

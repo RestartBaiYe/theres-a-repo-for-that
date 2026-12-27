@@ -2,6 +2,7 @@
   "name": "Ventoy",
   "repo": "ventoy/Ventoy",
   "about": "Makes a USB stick that can start any system image you copy onto it.",
+  "group": "Your computer",
   "solves": [
     "put several operating systems on one USB stick",
     "install Linux from a USB stick",

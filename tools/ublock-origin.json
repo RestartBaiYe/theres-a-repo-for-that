@@ -2,6 +2,7 @@
   "name": "uBlock Origin",
   "repo": "gorhill/uBlock",
   "about": "Blocks ads, trackers and pop-ups in your browser.",
+  "group": "Privacy and safety",
   "solves": [
     "block ads in my browser",
     "stop pop-ups on websites"

@@ -2,6 +2,7 @@
   "name": "yt-dlp",
   "repo": "yt-dlp/yt-dlp",
   "about": "Saves videos and sound from many websites, using the command line.",
+  "group": "Video and sound",
   "solves": [
     "save an online video to watch offline",
     "download a lecture to watch without internet",

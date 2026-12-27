@@ -2,6 +2,7 @@
   "name": "Deskflow",
   "repo": "deskflow/deskflow",
   "about": "Lets one mouse and keyboard control several computers on your network.",
+  "group": "Your computer",
   "solves": [
     "use one mouse and keyboard with two computers",
     "copy on one computer and paste on another"

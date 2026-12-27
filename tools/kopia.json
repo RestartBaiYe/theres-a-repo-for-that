@@ -2,6 +2,7 @@
   "name": "Kopia",
   "repo": "kopia/kopia",
   "about": "Makes encrypted backups with history to a disk or to the cloud.",
+  "group": "Files and sharing",
   "solves": [
     "back up my computer automatically",
     "keep old versions of my files"

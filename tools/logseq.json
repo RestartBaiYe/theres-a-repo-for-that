@@ -2,6 +2,7 @@
   "name": "Logseq",
   "repo": "logseq/logseq",
   "about": "Notes as an outline, with links between pages and a daily journal.",
+  "group": "Notes and studying",
   "solves": [
     "write notes that link to each other",
     "keep a daily journal with linked notes",

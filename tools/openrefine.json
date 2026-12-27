@@ -2,6 +2,7 @@
   "name": "OpenRefine",
   "repo": "OpenRefine/OpenRefine",
   "about": "Finds and fixes messy data, such as one name spelled five ways.",
+  "group": "Documents and reading",
   "solves": [
     "clean up a messy spreadsheet",
     "fix different spellings of the same name in a table"

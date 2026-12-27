@@ -2,6 +2,7 @@
   "name": "SquirrelDisk",
   "repo": "adileo/squirreldisk",
   "about": "Shows your disk as a chart, so the biggest folders stand out.",
+  "group": "Files and sharing",
   "solves": [
     "see what is filling up my disk",
     "find the biggest folders on my computer",

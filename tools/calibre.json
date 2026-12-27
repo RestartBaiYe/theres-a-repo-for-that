@@ -3,6 +3,7 @@
   "repo": "kovidgoyal/calibre",
   "site": "https://calibre-ebook.com",
   "about": "Organises ebooks, converts them and sends them to your reader.",
+  "group": "Documents and reading",
   "solves": [
     "convert an ebook for my Kindle",
     "organise my ebooks",

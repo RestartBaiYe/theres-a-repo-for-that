@@ -1,8 +1,8 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { PLACES, written } from '../src/tools';
+import { GROUPS, PLACES, runsFor, written } from '../src/tools';
 
-const KEYS = ['name', 'repo', 'site', 'about', 'solves', 'runsOn', 'steps', 'watchOut', 'triedBy'];
+const KEYS = ['name', 'repo', 'site', 'about', 'group', 'solves', 'runsOn', 'steps', 'watchOut', 'triedBy'];
 const SAFETY =
   `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; media-src blob: data:; form-action 'none'">`;
 const text = (value: unknown, most: number) => typeof value === 'string' && value.trim() === value && value.length > 0 && value.length <= most;
@@ -15,6 +15,7 @@ export function problems(id: string, tool: Record<string, any>): string[] {
   for (const key of Object.keys(tool)) say(KEYS.includes(key), `"${key}" is not a field we know. Use: ${KEYS.join(', ')}.`);
   say(text(tool.name, 60), '"name" is missing, longer than 60 characters, or has spaces around it.');
   say(text(tool.about, 200), '"about" is missing, longer than 200 characters, or has spaces around it.');
+  say(GROUPS.includes(tool.group), `"group" must be one of: ${GROUPS.join(', ')}.`);
   for (const [key, most] of [['solves', 100], ['steps', 200]] as const) {
     say(Array.isArray(tool[key]) && tool[key].length > 0 && tool[key].every((line: unknown) => text(line, most)),
       `"${key}" needs at least one line, and no line over ${most} characters.`);
@@ -40,7 +41,7 @@ describe('files in tools/', () => {
   });
 
   it('explains mistakes', () => {
-    expect(problems('My Tool', { name: 'x', about: '', solves: [], runsOn: ['fridge'], steps: ['a'], repo: 'https://github.com/a/b', extra: 1 })).toHaveLength(6);
+    expect(problems('My Tool', { name: 'x', about: '', solves: [], runsOn: ['fridge'], steps: ['a'], repo: 'https://github.com/a/b', extra: 1 })).toHaveLength(7);
   });
 });
 
@@ -53,3 +54,14 @@ describe('tools made here', () => {
     expect(written.get(id)!.repo, 'Leave out "repo" for tools made here').toBeUndefined();
   });
 });
+
+it.each([
+  [['Windows'], 'Windows', true],
+  [['Windows'], 'Android', false],
+  [['web browser'], 'iPhone', true],
+  [['browser extension'], 'Mac', true],
+  [['browser extension'], 'Android', false],
+  [['command line'], 'Linux', true],
+  [['command line', 'Linux'], 'Windows', false],
+  [['your own server'], 'Windows', false],
+] as const)('a tool for %j on %s: %s', (runsOn, device, expected) => expect(runsFor({ runsOn: [...runsOn] }, device)).toBe(expected));

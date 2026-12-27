@@ -2,6 +2,7 @@
   "name": "LosslessCut",
   "repo": "mifi/lossless-cut",
   "about": "Cuts and joins videos in seconds, because it does not re-encode them.",
+  "group": "Video and sound",
   "solves": [
     "cut a part out of a long video",
     "trim a video without losing quality",

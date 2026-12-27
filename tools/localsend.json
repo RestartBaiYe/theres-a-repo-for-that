@@ -3,6 +3,7 @@
   "repo": "localsend/localsend",
   "site": "https://localsend.org",
   "about": "Sends files between phones and computers on the same Wi-Fi. No account and no internet needed.",
+  "group": "Files and sharing",
   "solves": [
     "send files from my phone to my laptop",
     "share photos between Android and iPhone without a cable",

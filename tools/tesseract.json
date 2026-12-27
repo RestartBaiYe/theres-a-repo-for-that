@@ -2,6 +2,7 @@
   "name": "Tesseract",
   "repo": "tesseract-ocr/tesseract",
   "about": "Reads the text in pictures. Supports more than 100 languages.",
+  "group": "Documents and reading",
   "solves": [
     "get the text out of many scanned pages",
     "turn a picture into text on the command line"

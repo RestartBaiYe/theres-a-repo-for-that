@@ -2,6 +2,7 @@
   "name": "SumatraPDF",
   "repo": "sumatrapdfreader/sumatrapdf",
   "about": "A small and very fast reader for PDF, EPUB and comic files.",
+  "group": "Documents and reading",
   "solves": [
     "open PDF files faster on Windows",
     "small PDF reader for an old computer"

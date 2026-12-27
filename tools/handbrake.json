@@ -3,6 +3,7 @@
   "repo": "HandBrake/HandBrake",
   "site": "https://handbrake.fr",
   "about": "Turns almost any video into a smaller or more widely supported file.",
+  "group": "Video and sound",
   "solves": [
     "make a video file smaller",
     "convert a video to MP4",

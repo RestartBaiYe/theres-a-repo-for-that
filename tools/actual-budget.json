@@ -2,6 +2,7 @@
   "name": "Actual Budget",
   "repo": "actualbudget/actual",
   "about": "A private budget app that gives every bit of money a job.",
+  "group": "Home, money and habits",
   "solves": [
     "see where my money goes",
     "make a monthly budget"

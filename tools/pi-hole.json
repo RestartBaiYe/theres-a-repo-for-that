@@ -2,6 +2,7 @@
   "name": "Pi-hole",
   "repo": "pi-hole/pi-hole",
   "about": "Blocks ads for every device in your home, at the network level.",
+  "group": "Privacy and safety",
   "solves": [
     "block ads on my whole home network",
     "block ads on a TV"

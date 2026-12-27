@@ -3,6 +3,7 @@
   "repo": "ankitects/anki",
   "site": "https://apps.ankiweb.net",
   "about": "Flashcards that come back just before you would forget them.",
+  "group": "Notes and studying",
   "solves": [
     "remember what I study",
     "learn words in a new language",

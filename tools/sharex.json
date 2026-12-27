@@ -2,6 +2,7 @@
   "name": "ShareX",
   "repo": "ShareX/ShareX",
   "about": "Takes screenshots and recordings, and lets you mark them up or read the text in them.",
+  "group": "Your computer",
   "solves": [
     "take better screenshots on Windows",
     "take a screenshot of a whole scrolling page",

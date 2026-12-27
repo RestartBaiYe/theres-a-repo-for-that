@@ -3,6 +3,7 @@
   "repo": "HabitRPG/habitica",
   "site": "https://habitica.com",
   "about": "Turns habits and tasks into a role-playing game.",
+  "group": "Home, money and habits",
   "solves": [
     "build a daily habit",
     "make my to-do list fun"

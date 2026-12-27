@@ -2,6 +2,7 @@
   "name": "Cap",
   "repo": "CapSoftware/Cap",
   "about": "Records your screen and gives you a link to share.",
+  "group": "Video and sound",
   "solves": [
     "record my screen and share a link"
   ],

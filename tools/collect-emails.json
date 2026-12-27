@@ -1,6 +1,7 @@
 {
   "name": "Collect email addresses",
   "about": "Pulls every email address out of messages or any other text, and lists each one once.",
+  "group": "Documents and reading",
   "solves": [
     "get all the email addresses out of my messages",
     "collect email addresses from text",

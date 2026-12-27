@@ -2,6 +2,7 @@
   "name": "Stirling PDF",
   "repo": "Stirling-Tools/Stirling-PDF",
   "about": "Dozens of PDF tools in one place: merge, split, sign, compress, convert and more.",
+  "group": "Documents and reading",
   "solves": [
     "edit a PDF for free",
     "merge PDF files",

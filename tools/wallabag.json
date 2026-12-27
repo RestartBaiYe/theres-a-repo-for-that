@@ -2,6 +2,7 @@
   "name": "wallabag",
   "repo": "wallabag/wallabag",
   "about": "Saves web pages without the clutter, to read later.",
+  "group": "Documents and reading",
   "solves": [
     "save articles to read later",
     "replace Pocket"
