@@ -1,0 +1,17 @@
+{
+  "name": "Home Assistant",
+  "repo": "home-assistant/core",
+  "about": "Controls smart devices from many brands in one place, at home.",
+  "solves": [
+    "control all my smart lights in one app",
+    "make my smart home work without the cloud"
+  ],
+  "runsOn": [
+    "your own server"
+  ],
+  "steps": [
+    "Install it on a small computer that stays on.",
+    "Let it find your devices.",
+    "Add rules, such as lights on at sunset."
+  ]
+}

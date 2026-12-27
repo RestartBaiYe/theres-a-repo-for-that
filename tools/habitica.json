@@ -1,0 +1,19 @@
+{
+  "name": "Habitica",
+  "repo": "HabitRPG/habitica",
+  "about": "Turns habits and tasks into a role-playing game.",
+  "solves": [
+    "build a daily habit",
+    "make my to-do list fun"
+  ],
+  "runsOn": [
+    "web browser",
+    "Android",
+    "iPhone"
+  ],
+  "steps": [
+    "Sign up on habitica.com or install the app.",
+    "Add habits and tasks.",
+    "Tick them off to level up."
+  ]
+}

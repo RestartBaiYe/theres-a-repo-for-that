@@ -1,0 +1,21 @@
+{
+  "name": "Spliit",
+  "repo": "spliit-app/spliit",
+  "about": "Keeps track of shared costs in a group and shows who owes what.",
+  "solves": [
+    "split bills with friends",
+    "share expenses on a trip",
+    "work out who owes whom",
+    "track shared costs with flatmates"
+  ],
+  "runsOn": [
+    "web browser",
+    "your own server"
+  ],
+  "steps": [
+    "Open spliit.app in your browser.",
+    "Create a group and share its link.",
+    "Add each cost and who it was for."
+  ],
+  "watchOut": "Anyone with the group link can see and change it."
+}

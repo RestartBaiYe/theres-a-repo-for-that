@@ -1,0 +1,20 @@
+{
+  "name": "Actual Budget",
+  "repo": "actualbudget/actual",
+  "about": "A private budget app that gives every bit of money a job.",
+  "solves": [
+    "see where my money goes",
+    "make a monthly budget"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "your own server"
+  ],
+  "steps": [
+    "Install the desktop app or run it on a server.",
+    "Add your accounts and what is in them.",
+    "Divide your money over categories."
+  ]
+}

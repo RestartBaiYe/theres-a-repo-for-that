@@ -1,0 +1,21 @@
+{
+  "name": "Super Productivity",
+  "repo": "super-productivity/super-productivity",
+  "about": "A to-do list with time tracking and focus timers.",
+  "solves": [
+    "plan my day and track my time",
+    "stay focused while I work"
+  ],
+  "runsOn": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "web browser"
+  ],
+  "steps": [
+    "Install it or open it in your browser.",
+    "Add today's tasks.",
+    "Press play on the one you are doing."
+  ]
+}
